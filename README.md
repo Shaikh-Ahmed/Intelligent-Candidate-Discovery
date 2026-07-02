@@ -3,6 +3,8 @@
 > **Redrob Hackathon — Data & AI Challenge**  
 > AI-powered candidate ranking engine for the Senior AI Engineer role.
 
+**🔥 Live Demo (Sandbox):** [HuggingFace Spaces Dashboard](https://huggingface.co/spaces/itsfaiz/INDIA-RUNS-HACKATHON)
+
 ## 🏗️ Architecture
 
 ```
@@ -154,4 +156,4 @@ Rule-based detection of ~80 impossible profiles:
 
 ## 📝 License
 
-Built for the Redrob Hackathon — Data & AI Challenge.
+Built for the INDIA RUNS Hackathon on Hack 2 Skill — Data & AI Challenge.
