@@ -1,0 +1,27 @@
+# Environments and Secrets
+.env
+venv/
+.venv/
+env/
+
+# Large files and generated outputs
+candidates.jsonl
+precomputed/
+
+# Unnecessary files for submission
+unnecessary_files/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Pytest / Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Editor / OS files
+.DS_Store
+.vscode/
+.idea/

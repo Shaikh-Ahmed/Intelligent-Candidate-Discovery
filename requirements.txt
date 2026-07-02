@@ -1,0 +1,23 @@
+# Core
+numpy>=1.24.0
+pandas>=2.0.0
+pyarrow>=14.0.0
+
+# Embeddings & Vector Search
+sentence-transformers>=2.7.0
+faiss-cpu>=1.7.4
+torch>=2.0.0
+
+# LLM Integration (pre-computation + UI only)
+langchain>=0.2.0
+langchain-openai>=0.1.0
+langchain-core>=0.2.0
+openai>=1.0.0
+
+# Web UI
+streamlit>=1.30.0
+
+# Utilities
+python-dotenv>=1.0.0
+tqdm>=4.65.0
+torchvision>=0.15.0
